@@ -1,0 +1,17 @@
+directories:
+  output: dist-electron
+  buildResources: build
+appId: com.drone.management
+productName: DroneOS
+files:
+  - filter:
+      - dist/**/*
+      - electron/**/*
+      - server/**/*
+win:
+  target: nsis
+mac:
+  target: dmg
+linux:
+  target: AppImage
+electronVersion: 25.9.8
