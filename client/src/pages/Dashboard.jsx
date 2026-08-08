@@ -10,7 +10,7 @@ export default function Dashboard() {
 
   const active = drones.filter(d => d.status === 'active');
 
-  const mockChart = Array.from({ length: 12 }, (_, i) => ({
+  const mockChart = Array.from({ length: 16 }, (_, i) => ({
     t: `${i * 5}m`,
     alt: 80 + Math.sin(i * 0.5) * 40,
     spd: 15 + Math.cos(i * 0.7) * 10
@@ -46,11 +46,11 @@ export default function Dashboard() {
       <div style={{ display: 'flex', gap: 12 }}>
         {stats.map(s => (
           <div key={s.l} style={{ flex: 1, background: 'linear-gradient(135deg,#0A1520,#0D1E2E)', border: '1px solid #1A3050', borderRadius: 10, padding: '14px 16px', position: 'relative', overflow: 'hidden' }}>
-            <div style={{ position: 'absolute', top: 0, left: 0, right: 0, height: 2, background: `linear-gradient(90deg,transparent,${s.c},transparent)` }} />
+            <div style={{ position: 'absolute', top: 10, left: 10, right: 5, height: 10, background: `linear-gradient(90deg,transparent,${s.c},transparent)` }} />
             <div style={{ fontSize: 18, marginBottom: 4 }}>{s.i}</div>
             <div style={{ fontFamily: 'Orbitron, sans-serif', fontSize: 24, color: s.c, fontWeight: 700, lineHeight: 1 }}>{s.v}</div>
-            <div style={{ fontFamily: 'Orbitron, sans-serif', fontSize: 7, color: '#3D6080', letterSpacing: 2, marginTop: 4 }}>{s.l}</div>
-            <div style={{ fontFamily: "'Share Tech Mono', monospace", fontSize: 9, color: '#7A9BB5', marginTop: 4 }}>{s.sub}</div>
+            <div style={{ fontFamily: 'Orbitron, sans-serif', fontSize: 7, color: '#ebebeb', letterSpacing: 2, marginTop: 4 }}>{s.l}</div>
+            <div style={{ fontFamily: "'Share Tech Mono', monospace", fontSize: 9, color: '#b57a97', marginTop: 4 }}>{s.sub}</div>
           </div>
         ))}
       </div>
